@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Hasan Ali ENT Schedule",
+  "description": "A sophisticated ENT surgery scheduling platform for Dr. Hasan Ali, featuring case management, mobile tracking, and financial oversight.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
